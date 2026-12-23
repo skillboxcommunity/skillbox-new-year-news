@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Новогодний вестник Skillbox</title>
+<meta name="description" content="Новогодняя газета болталки разработчиков игр: наши проекты, мемы, истории и приветы друг другу.">
+<link rel="stylesheet" href="style.css"><script defer src="pages.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#reader">Перейти к газете</a>
+<header><img src="skillbox.png" width="110" height="25" alt="Skillbox"><a class="download" href="vestnik.pdf" download>Скачать PDF</a></header>
+<main>
+<div class="intro"><h1>Новогодний<br>вестник</h1><p>Наши игры, разговоры и маленькие победы.<br>Вспоминаем год вместе с болталкой разработчиков игр.</p><img class="ornament" src="blue-bauble.png" alt="" aria-hidden="true"></div>
+<section id="reader" aria-label="Читать вестник">
+<div class="toolbar"><label for="rubric">Рубрика<select id="rubric"></select></label><div class="paging"><button id="prev" type="button" aria-label="Предыдущая страница">←</button><span id="counter" role="status" aria-live="polite"></span><button id="next" type="button" aria-label="Следующая страница">→</button></div><button id="zoom" type="button" aria-pressed="false">Увеличить</button></div>
+<div class="paper-wrap"><img id="paper" src="page-01.jpg" width="1273" height="1800" alt="Обложка новогоднего вестника"></div>
+<details id="text-view"><summary>Текст страницы</summary><div id="page-text"></div></details>
+<div class="bottom"><button id="bottom-prev" type="button">← Назад</button><a href="#reader">К началу страницы</a><button id="bottom-next" type="button">Дальше →</button></div>
+</section>
+</main>
+<footer><p>С наступающим, болталка!<br>До встречи в новых проектах и новых разговорах.</p><a href="vestnik.pdf" target="_blank" rel="noopener">Открыть PDF</a></footer>
+</body></html>
